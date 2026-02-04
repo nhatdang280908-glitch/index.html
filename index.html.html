@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Xu Hướng Thời Trang Đông 2026</title>
+
+<style>
+body{
+   font-family: Arial, sans-serif;
+   margin:0;
+   background:#f0f0f0;
+   color:#333;
+}
+
+/* HEADER */
+header{
+   background:#1a1a1a;
+   color:white;
+   text-align:center;
+   padding:30px;
+   letter-spacing:2px;
+}
+
+/* MENU PHỤ */
+.sub-nav{
+   background:#555;
+   text-align:center;
+   padding:8px;
+}
+.sub-nav a{
+   color:#eee;
+   margin:0 12px;
+   text-decoration:none;
+   font-size:13px;
+}
+.sub-nav a:hover{color:#ff9900;}
+
+/* MENU CHÍNH */
+nav{
+   background:#333;
+   padding:10px;
+   text-align:center;
+}
+nav a{
+   color:white;
+   margin:0 15px;
+   text-decoration:none;
+}
+nav a:hover{color:#ff9900;}
+
+.container{
+   max-width:1000px;
+   margin:30px auto;
+   padding:0 20px;
+}
+
+h2{
+   color:#cc0033;
+   border-bottom:3px solid #ff9900;
+   padding-bottom:5px;
+}
+
+.section-box{
+   background:white;
+   padding:25px;
+   margin-bottom:30px;
+   border-radius:5px;
+   box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.fashion-img{
+   width:100%;
+   max-width:600px;
+   display:block;
+   margin:15px auto;
+   border:1px solid #ddd;
+}
+
+/* FORM */
+label{font-weight:bold;}
+input, textarea{
+   width:90%;
+   padding:10px;
+   margin-bottom:15px;
+   border:1px solid #ccc;
+}
+button{
+   background:#cc0033;
+   color:white;
+   border:none;
+   padding:10px 20px;
+   cursor:pointer;
+}
+
+/* TABLE */
+table{
+   width:100%;
+   border-collapse:collapse;
+}
+th,td{
+   border:1px solid #ccc;
+   padding:10px;
+}
+th{background:#eee;}
+
+footer{
+   background:#1a1a1a;
+   color:#aaa;
+   text-align:center;
+   padding:20px;
+   font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FASHION TRENDS 2026</h1>
+<p>Thiết kế trang web – Thực hành HTML & CSS</p>
+</header>
+
+<nav class="sub-nav">
+<a href="#">Trang chủ</a>
+<a href="#">Giới thiệu</a>
+<a href="#">Hoạt động</a>
+<a href="#">Liên hệ</a>
+</nav>
+
+<nav>
+<a href="#muadong">Thời Trang Đông</a>
+<a href="#mausac">Màu sắc</a>
+<a href="#phukien">Phụ kiện</a>
+<a href="#lienhe">Đăng ký</a>
+</nav>
+
+<div class="container">
+
+<div class="section-box">
+<h2>Giới thiệu nhanh</h2>
+<p>
+Chào mừng bạn đến với không gian thời trang – nơi phong cách gặp gỡ sáng tạo.
+Các thiết kế được chọn lọc kỹ lưỡng nhằm mang đến sự tinh tế và hiện đại.
+</p>
+</div>
+
+<div class="section-box">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+<div class="section-box"><h3>Nội dung 1</h3><p>Mô tả ngắn nội dung 1</p></div>
+<div class="section-box"><h3>Nội dung 2</h3><p>Mô tả ngắn nội dung 2</p></div>
+<div class="section-box"><h3>Nội dung 3</h3><p>Mô tả ngắn nội dung 3</p></div>
+<div class="section-box"><h3>Nội dung 4</h3><p>Mô tả ngắn nội dung 4</p></div>
+</div>
+</div>
+
+<div id="muadong" class="section-box">
+<h2>🧥 Thời Trang Mùa Đông</h2>
+<p>Cashmere, da và tweed lên ngôi. Phong cách layering vẫn giữ vị trí chủ đạo.</p>
+<img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/502/737/products/o1cn01w8ec8y1re2kj5q40b3433775.jpg?v=1730955827380" class="fashion-img">
+</div>
+
+<div id="mausac" class="section-box">
+<h2>🎨 Màu sắc chủ đạo</h2>
+<ul>
+<li>Xanh đen (Midnight Blue)</li>
+<li>Cà phê sữa (Latte Brown)</li>
+<li>Xanh rêu (Moss Green)</li>
+</ul>
+</div>
+
+<div id="phukien" class="section-box">
+<h2>👜 Phụ kiện nổi bật</h2>
+<table>
+<tr><th>Phụ kiện</th><th>Xu hướng</th><th>Phối hợp</th></tr>
+<tr><td>Túi xách</td><td>Dáng hộp</td><td>Màu tương phản</td></tr>
+<tr><td>Khăn</td><td>Len dày</td><td>Quàng tự nhiên</td></tr>
+<tr><td>Giày</td><td>Bốt cao cổ</td><td>Váy midi</td></tr>
+</table>
+</div>
+
+<div id="lienhe" class="section-box">
+<h2>💌 Đăng ký nhận tin</h2>
+<form>
+<label>Họ tên</label>
+<input type="text">
+<label>Email</label>
+<input type="email">
+<button>Đăng ký</button>
+</form>
+</div>
+
+<div class="section-box">
+<h2>📝 Góp ý cho trang</h2>
+<form>
+<label>Họ tên</label>
+<input type="text">
+<label>Email</label>
+<input type="email">
+<label>Nội dung góp ý</label>
+<textarea rows="4"></textarea>
+<button>Gửi góp ý</button>
+</form>
+</div>
+
+<div class="section-box">
+<h2>📌 Danh sách góp ý</h2>
+<table>
+<tr><th>STT</th><th>Họ tên</th><th>Email</th><th>Nội dung</th></tr>
+<tr><td colspan="4" style="text-align:center">Chưa có góp ý</td></tr>
+</table>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 FashionStyle Magazine</p>
+<p>Thiết kế web – Tin học 12</p>
+</footer>
+
+</body>
+</html>
